@@ -1,0 +1,14 @@
+{
+  "node": "@leap-ai/n8n-nodes-leap.leap",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Marketing & Content", "Development"],
+  "resources": {
+    "credentialDocumentation": [
+      { "url": "https://www.tryleap.ai/docs/integrations/n8n#credentials" }
+    ],
+    "primaryDocumentation": [
+      { "url": "https://www.tryleap.ai/docs/integrations/n8n" }
+    ]
+  }
+}

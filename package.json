@@ -1,0 +1,49 @@
+{
+  "name": "@leap-ai/n8n-nodes-leap",
+  "version": "0.1.0",
+  "description": "n8n node for Leap: run any of Leap's image, video, audio and speech models from a workflow, paid from one balance.",
+  "license": "MIT",
+  "homepage": "https://www.tryleap.ai/docs/integrations/n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "leap",
+    "image-generation",
+    "video-generation",
+    "text-to-speech"
+  ],
+  "author": {
+    "name": "Leap Labs Inc.",
+    "email": "hello@tryleap.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fuen-inc/n8n-nodes-leap.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": ["dist"],
+  "publishConfig": { "access": "public", "provenance": true },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": ["dist/credentials/LeapApi.credentials.js"],
+    "nodes": ["dist/nodes/Leap/Leap.node.js"]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^0.52.5",
+    "eslint": "9.39.4",
+    "prettier": "3.8.3",
+    "release-it": "20.2.0",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
