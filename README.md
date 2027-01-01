@@ -4,13 +4,27 @@ This [n8n](https://n8n.io) community node runs Leap's models from a workflow: im
 
 ## Install
 
-In self-hosted n8n, open **Settings → Community Nodes → Install**. Enter `@leap-ai/n8n-nodes-leap`.
+n8n verified the Leap AI node. You can install it from the canvas on n8n Cloud and in self-hosted n8n. Only an instance owner or an admin can install a node.
 
-n8n Cloud requires [verification by n8n](https://docs.n8n.io/integrations/community-nodes/installation/). Until then, use the HTTP Request node with [Leap’s REST API](https://www.tryleap.ai/docs/quickstart).
+1. Open a workflow that has a trigger. In an empty workflow, the search shows only triggers.
+2. Select **+** on the canvas.
+3. Search for `Leap`, then select **Leap AI**.
+4. Select **Install node**.
+
+If you cannot find Leap AI on n8n Cloud, the instance owner can turn on **Verified community nodes**. This setting is in **Instance settings** in the [n8n Cloud console](https://docs.n8n.io/deploy/use-n8n-cloud/use-the-cloud-console), also called the Admin Panel.
+
+If Leap AI still does not show, the instance needs a restart. A restart stops all workflows that run at that time, and the instance is offline for a short time. When no workflow runs, select **Restart** in **Instance settings**.
+
+In self-hosted n8n, you can also install the node from npm:
+
+1. Open **Instance settings → Community nodes**, then select **Install**.
+2. Enter `@leap-ai/n8n-nodes-leap`.
+3. Read the risk notice. To accept it, select **I understand the risks of installing unverified code from a public source.**
+4. Select **Install**.
 
 ## Credentials
 
-Create a key at [app.tryleap.ai/go/api](https://app.tryleap.ai/go/api?utm_source=n8n&utm_medium=integration&utm_campaign=n8n), pick a plan on the same page (keys run on paid credit; plans start at $5 a month), then add a **Leap API** credential in n8n with the key.
+Create a key at [app.tryleap.ai/go/api](https://app.tryleap.ai/go/api?utm_source=n8n&utm_medium=integration&utm_campaign=n8n), add credit on the same page (keys run on paid credit; $5 is enough), then add a **Leap API** credential in n8n with the key.
 
 ## Operations
 
